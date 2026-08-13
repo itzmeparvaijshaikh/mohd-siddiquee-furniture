@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mohd Siddiquee Furniture House — custom wooden furniture made with quality craftsmanship in Khardauri, Shri Dutt Ganj, Balrampur, Uttar Pradesh.">
+<title>Mohd Siddiquee Furniture House</title>
+<style>
+:root{
+  --wood:#6b3f22;--wood2:#9a6238;--cream:#f7f1e8;--dark:#211812;
+  --gold:#c99a52;--white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--dark);background:var(--cream);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(33,24,18,.96);color:#fff;box-shadow:0 4px 18px #0002}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:Georgia,serif;font-size:22px;font-weight:bold}
+.logo span{display:block;font-family:Arial;font-size:10px;letter-spacing:2px;color:#dcb77d;margin-top:-3px}
+nav{display:flex;gap:26px;font-weight:600;font-size:14px}
+nav a:hover{color:#e3bd7c}
+.menu{display:none;background:none;border:0;color:#fff;font-size:28px}
+.hero{min-height:650px;display:grid;place-items:center;text-align:center;color:#fff;position:relative;overflow:hidden;
+background:linear-gradient(#1d130dcc,#1d130d99),url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85") center/cover}
+.hero-content{max-width:820px;padding:70px 0}
+.badge{display:inline-block;border:1px solid #e1bf83;border-radius:50px;padding:8px 18px;color:#f0d49e;font-size:13px;letter-spacing:1px;margin-bottom:22px}
+h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,76px);line-height:1.05;margin-bottom:22px}
+.hero p{font-size:19px;max-width:650px;margin:0 auto 32px;color:#f4ece2}
+.buttons{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 24px;border-radius:8px;font-weight:bold;display:inline-block}
+.primary{background:var(--gold);color:#20150e}.secondary{border:1px solid #fff;color:#fff}
+.primary:hover{background:#ddb56e}.secondary:hover{background:#fff;color:#211812}
+section{padding:80px 0}
+.section-head{text-align:center;max-width:700px;margin:0 auto 45px}
+.kicker{color:var(--wood2);font-weight:bold;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h2{font-family:Georgia,serif;font-size:40px;margin:8px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:14px;padding:30px;box-shadow:0 8px 30px #4c2b1514;border:1px solid #eadbca}
+.icon{font-size:36px;margin-bottom:14px}.card h3{font-family:Georgia,serif;font-size:23px;margin-bottom:8px}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-photo{height:430px;border-radius:18px;background:linear-gradient(#0003,#0003),url("https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=85") center/cover}
+.about h2{text-align:left}.about p{margin:15px 0;color:#5f5148}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.point{font-weight:700}.point::before{content:"✓";color:var(--gold);margin-right:8px}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{height:250px;border-radius:14px;overflow:hidden;position:relative;background-size:cover;background-position:center;display:flex;align-items:flex-end}
+.product:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#1b100cdd)}
+.product span{position:relative;z-index:2;color:#fff;font-family:Georgia,serif;font-size:20px;font-weight:bold;padding:20px}
+.contact{background:#261a13;color:#fff}.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px}
+.contact h2{color:#fff;text-align:left}.contact-card{background:#34231a;padding:28px;border:1px solid #5c4433;border-radius:16px}
+.info{display:flex;gap:14px;margin:18px 0}.info strong{display:block;color:#dfbd83}.info a{color:#fff}
+footer{background:#170f0b;color:#cfc3b9;padding:25px 0;text-align:center;font-size:13px}
+.float{position:fixed;right:18px;bottom:18px;background:#1c9b56;color:#fff;padding:14px 18px;border-radius:50px;font-weight:bold;box-shadow:0 7px 25px #0004;z-index:30}
+@media(max-width:800px){
+ nav{display:none;position:absolute;left:0;right:0;top:72px;background:#211812;padding:20px;flex-direction:column;gap:15px}
+ nav.open{display:flex}.menu{display:block}
+ .grid,.products{grid-template-columns:1fr 1fr}.about-grid,.contact-grid{grid-template-columns:1fr}
+ .about-photo{height:300px}
+}
+@media(max-width:520px){section{padding:60px 0}.grid,.products,.points{grid-template-columns:1fr}h2{font-size:32px}.hero{min-height:600px}.logo{font-size:18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">MOHD SIDDIQUEE <span>FURNITURE HOUSE</span></a>
+    <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#collection">Collection</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="container hero-content">
+    <div class="badge">CRAFTED WITH CARE • BUILT TO LAST</div>
+    <h1>Beautiful Wooden Furniture, Made for Your Home</h1>
+    <p>Custom wooden furniture crafted by MOHD SIDDIQUEE with a focus on quality, durability and timeless design.</p>
+    <div class="buttons">
+      <a class="btn primary" href="tel:8874822987">📞 Call Now</a>
+      <a class="btn secondary" href="https://wa.me/918874822987?text=Hello%20Mohd%20Siddiquee%20Furniture%20House,%20I%20would%20like%20to%20know%20about%20your%20furniture." target="_blank">💬 WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head"><div class="kicker">What We Do</div><h2>Furniture Crafted for You</h2><p>From everyday essentials to custom pieces, we build furniture around your needs.</p></div>
+    <div class="grid">
+      <div class="card"><div class="icon">🪵</div><h3>Wooden Furniture</h3><p>Strong and elegant furniture made with careful workmanship and attention to detail.</p></div>
+      <div class="card"><div class="icon">📐</div><h3>Custom Designs</h3><p>Have a size, style or design in mind? Discuss your requirements and create a piece that fits your space.</p></div>
+      <div class="card"><div class="icon">🛠️</div><h3>Made to Last</h3><p>Practical construction and quality finishing for furniture designed for everyday use.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="container about-grid">
+    <div class="about-photo" aria-label="Wooden furniture"></div>
+    <div>
+      <div class="kicker">About Us</div><h2>Traditional Craftsmanship. Modern Style.</h2>
+      <p><strong>MOHD SIDDIQUEE Furniture House</strong> creates wooden furniture for homes and spaces that deserve a personal touch.</p>
+      <p>We focus on dependable craftsmanship, useful designs and a finish that makes every piece feel at home.</p>
+      <div class="points"><div class="point">Custom work</div><div class="point">Quality craftsmanship</div><div class="point">Practical designs</div><div class="point">Personal service</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="collection">
+  <div class="container">
+    <div class="section-head"><div class="kicker">Our Collection</div><h2>Popular Furniture</h2><p>Examples of the furniture categories we can create or customize.</p></div>
+    <div class="products">
+      <div class="product" style="background-image:url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80')"><span>Sofas & Seating</span></div>
+      <div class="product" style="background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80')"><span>Beds & Bedroom</span></div>
+      <div class="product" style="background-image:url('https://images.unsplash.com/photo-1549497538-303791108f95?auto=format&fit=crop&w=800&q=80')"><span>Tables</span></div>
+      <div class="product" style="background-image:url('https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80')"><span>Storage & Cabinets</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container contact-grid">
+    <div>
+      <div class="kicker">Get In Touch</div><h2>Let's Build Something Beautiful</h2>
+      <p>For furniture enquiries, custom orders and pricing, contact us directly.</p>
+    </div>
+    <div class="contact-card">
+      <div class="info"><div>📍</div><div><strong>Address</strong>Vill Khardauri, Post Shri Dutt Ganj,<br>District Balrampur, Uttar Pradesh</div></div>
+      <div class="info"><div>📞</div><div><strong>Phone</strong><a href="tel:8874822987">8874822987</a></div></div>
+      <div class="buttons" style="justify-content:flex-start;margin-top:25px">
+        <a class="btn primary" href="tel:8874822987">Call Us</a>
+        <a class="btn secondary" href="https://wa.me/918874822987" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">© 2026 MOHD SIDDIQUEE Furniture House • Khardauri, Shri Dutt Ganj, Balrampur, Uttar Pradesh</div>
+</footer>
+<a class="float" href="https://wa.me/918874822987" target="_blank" aria-label="WhatsApp">💬 WhatsApp</a>
+</body>
+</html>
